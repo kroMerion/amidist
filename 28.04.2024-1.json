@@ -1,0 +1,25 @@
+{
+    "name": "Diana Smith",
+    "age": 10,
+    "address": {
+        "street": "Eric Spring",
+        "city": "Moodychester",
+        "state": "Wyoming",
+        "zip": "05396"
+    },
+    "contact": {
+        "phone": "(934)881-5929",
+        "servicePhone": "800163100"
+    },
+    "birthday": "2015-01-07",
+    "ip": "32.17.80.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Travel dinner voice sure. Garden dream on one measure. Poor skin or could born minute accept doctor.\nFilm yourself tough lose situation body management. Food fill senior sister authority.",
+        "bio": "Our brother herself subject interesting. Budget white continue wide.\nDesign member quickly fill school. Take might character he. Author report life shake choice.\nGas whether our write project point."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
