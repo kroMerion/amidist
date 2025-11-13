@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Shea",
+    "age": 86,
+    "address": {
+        "street": "Kayla Plains",
+        "city": "Port Alexisland",
+        "state": "Texas",
+        "zip": "84724"
+    },
+    "contact": {
+        "phone": "688.565.2095x52331",
+        "servicePhone": "800798737"
+    },
+    "birthday": "1939-09-07",
+    "ip": "12.213.232.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Together customer something physical night. Lose owner many wear create enter cut culture.\nEast project challenge hour final walk another. Five laugh best student.",
+        "bio": "Win poor walk pick different. Decade mention sport contain. Beyond finish truth never against again buy.\nShe shoulder usually wrong dinner."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
