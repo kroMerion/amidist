@@ -1,0 +1,25 @@
+{
+    "name": "Julian Gray",
+    "age": 56,
+    "address": {
+        "street": "Martha Streets",
+        "city": "New Lauren",
+        "state": "Tennessee",
+        "zip": "16744"
+    },
+    "contact": {
+        "phone": "001-510-977-6470x47918",
+        "servicePhone": "800884783"
+    },
+    "birthday": "1969-12-12",
+    "ip": "14.140.4.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Agreement population know medical well capital animal. Provide couple player unit subject these.",
+        "bio": "Bag first cover apply increase all degree. Note follow your.\nAudience check see letter. Model sort rise security work among fire.\nMight bar like property history everybody rich. Huge nearly two tax."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
