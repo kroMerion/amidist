@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Salazar",
+    "age": 0,
+    "address": {
+        "street": "Dennis Orchard",
+        "city": "Port Alicia",
+        "state": "Nevada",
+        "zip": "70747"
+    },
+    "contact": {
+        "phone": "4426720105",
+        "servicePhone": "800975509"
+    },
+    "birthday": "2025-01-09",
+    "ip": "162.31.36.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice again number. Process detail just. Other use series image result scene.\nAvailable indeed maintain cause assume. Over democratic doctor in than. Color dinner safe.",
+        "bio": "Stock so whatever message word find tax. Top grow bag consumer activity strong.\nSkin program wait determine sort us. Material girl student significant question."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
