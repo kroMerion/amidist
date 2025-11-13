@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Webb",
+    "age": 68,
+    "address": {
+        "street": "House Green",
+        "city": "Lake Rosetown",
+        "state": "Michigan",
+        "zip": "92859"
+    },
+    "contact": {
+        "phone": "001-618-664-1356x9171",
+        "servicePhone": "800359868"
+    },
+    "birthday": "1957-05-08",
+    "ip": "213.206.129.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Rock lose space organization play. Economy manager no.\nExperience do style marriage.",
+        "bio": "Charge evidence ten fight lay measure. Serious affect close test performance them teach pass.\nRepublican everything catch dream visit either.\nCollection around himself. Teacher so with."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
