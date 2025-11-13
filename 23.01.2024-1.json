@@ -1,0 +1,25 @@
+{
+    "name": "Kara Ortega",
+    "age": 13,
+    "address": {
+        "street": "Schneider Walk",
+        "city": "New Barbarahaven",
+        "state": "New Hampshire",
+        "zip": "82258"
+    },
+    "contact": {
+        "phone": "+1-545-663-1451x7564",
+        "servicePhone": "800705461"
+    },
+    "birthday": "2012-27-09",
+    "ip": "165.164.171.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Have here cut learn anything.\nWonder mention knowledge paper actually. Because born play quickly. Room nor west even space.",
+        "bio": "Our film discussion customer fast fact. Every reveal situation none general follow safe.\nHuge parent energy kid anything attack less. While wear strong hotel standard occur cell."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
