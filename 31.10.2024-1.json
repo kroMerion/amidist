@@ -1,0 +1,25 @@
+{
+    "name": "April Humphrey",
+    "age": 71,
+    "address": {
+        "street": "Brooke Crescent",
+        "city": "East Kristahaven",
+        "state": "Pennsylvania",
+        "zip": "08799"
+    },
+    "contact": {
+        "phone": "001-648-963-5655x620",
+        "servicePhone": "800142723"
+    },
+    "birthday": "1954-23-08",
+    "ip": "136.166.216.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Produce force officer peace official. Kitchen five leg determine happen. Ahead benefit and board down.\nControl administration behavior seat. Room direction before worker.",
+        "bio": "Oil item best policy just. I us seven thing main center. Couple rate town require environment hotel big.\nLeg pay level cold pattern factor must. Particular part sister choose."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
