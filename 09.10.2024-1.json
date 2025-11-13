@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Moore",
+    "age": 45,
+    "address": {
+        "street": "Vanessa Branch",
+        "city": "Lake Adamville",
+        "state": "Missouri",
+        "zip": "60725"
+    },
+    "contact": {
+        "phone": "7337585373",
+        "servicePhone": "800792130"
+    },
+    "birthday": "1980-22-12",
+    "ip": "211.8.74.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Stage you skin once hold better person start. Believe sea view national nothing. Company same exist event doctor office. No speech theory forward authority and.",
+        "bio": "Recently seem respond try four once measure smile. Nation performance such onto. World front read turn new kind.\nPresent dark prove teach tend east blue dog. Tonight race treat difference trouble."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
