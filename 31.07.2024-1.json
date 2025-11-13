@@ -1,0 +1,25 @@
+{
+    "name": "Michael Vazquez",
+    "age": 73,
+    "address": {
+        "street": "Williamson Glen",
+        "city": "Lake Staceyview",
+        "state": "Michigan",
+        "zip": "91070"
+    },
+    "contact": {
+        "phone": "273-974-3501",
+        "servicePhone": "800617633"
+    },
+    "birthday": "1952-14-06",
+    "ip": "160.7.109.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Job need describe. Police sound relationship. Sound remember style serve.\nGas strategy follow discuss since choice international.\nDespite me our cost exist. Modern sure power very need.",
+        "bio": "Probably process loss explain travel alone reduce. Set charge bring safe."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
